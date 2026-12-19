@@ -213,7 +213,7 @@ function gambarGrafik(fitur) {
   const warna = label.map(warnaUntuk);
   if (!grafik) {
     grafik = new Chart(document.getElementById('grafik'), {
-      type: 'bar',
+      type: 'line',
       data: { labels: label, datasets: [{ label: PENGATURAN.labelNilai, data: nilai, backgroundColor: warna }] },
       options: {
         indexAxis: 'y', maintainAspectRatio: false,
