@@ -213,13 +213,13 @@ function gambarGrafik(fitur) {
   const warna = label.map(warnaUntuk);
   if (!grafik) {
     grafik = new Chart(document.getElementById('grafik'), {
-      type: 'line',
+      type: 'bar',
       data: { labels: label, datasets: [{ label: PENGATURAN.labelNilai, data: nilai, backgroundColor: warna }] },
       options: {
-        indexAxis: 'y', maintainAspectRatio: false,
+        maintainAspectRatio: false,
         plugins: { legend: { display: false } },
         // beginAtZero: sumbu selalu mulai dari nol agar panjang batang dapat dibandingkan.
-        scales: { x: { beginAtZero: true, ticks: { precision: 0 }, title: { display: true, text: PENGATURAN.labelNilai } } }
+        scales: { y: { beginAtZero: true, ticks: { precision: 0 }, title: { display: true, text: PENGATURAN.labelNilai } } }
       }
     });
   } else {
