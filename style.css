@@ -1,9 +1,9 @@
 /* Warna dan ukuran dasar. Ubah di sini agar seluruh halaman ikut berubah. */
 :root {
-  --warna-utama: #4a1d7a;
-  --warna-latar: #f6f3fa;
-  --warna-teks: #231a33;
-  --warna-garis: #dcd3e8;
+  --warna-utama: #2d1150;
+  --warna-latar: #f3f0f7;
+  --warna-teks: #1a1228;
+  --warna-garis: #d6cde2;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: var(--warna-teks); background: var(--warna-latar); line-height: 1.5; }
